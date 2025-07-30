@@ -1,0 +1,617 @@
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: string, User Query: What is Dipesh Dhiman's educational background?, Model: ModelName.GPT_3_5_TURBO
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC90200>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC90440>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.1s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC90620>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC912B0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC91370>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.4s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC91520>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC91940>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC91A00>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 3.2s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC91BB0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC90680>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC924B0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+ERROR:backoff:Giving up send_request(...) after 4 tries (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001B83CC92D20>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+INFO:root:Session ID: string, User Query: what is dipesh background, Model: ModelName.GPT_3_5_TURBO
+INFO:root:Session ID: string, User Query: what is dipesh background, Model: ModelName.GPT_3_5_TURBO
+INFO:root:Session ID: string, User Query: what is dipesh background, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: c1630cbf-61da-47c9-b265-7e0c038d0966, User Query: who is dipesh, Model: ModelName.GPT_3_5_TURBO
+INFO:root:Session ID: 3f2522a9-ad37-4696-989e-9c23a5c99ec4, User Query: who is dipesh, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2e3f679c-52f0-464e-8277-6d815abb9b94, User Query: What is Dipesh Dhiman's educational background?, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: f770c410-a16c-4a44-894b-3bb27c3778b7, User Query: What is Dipesh Dhima educational background?, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: d457c00e-f420-4fb8-b7be-79e76fb06b05, User Query: What is Dipesh Dhima educational background?, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: string, User Query: string, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: string, User Query: whats dipesh, Model: ModelName.GPT_3_5_TURBO
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ad8f4d86-9de3-463b-a381-c17d694b52c0, User Query: dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ad8f4d86-9de3-463b-a381-c17d694b52c0, AI Response: How can I assist you with information regarding Dipesh?
+INFO:root:Session ID: 1b5d6dba-9ee1-460c-aa7b-ccace17842b5, User Query: whats dipesh bg, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 1b5d6dba-9ee1-460c-aa7b-ccace17842b5, AI Response: Based on the provided information, Dipesh Dhiman is a B.Tech student pursuing Computer Engineering at Delhi Technological University, New Delhi. He has a good academic record with a CGPA of 8.0 in his B.Tech program and scored 91.8% in his Class XII exams (AISSCE/CBSE) and 92.0% in his Class X exams (AISCE/CBSE). Dipesh has worked as a Backend Developer Intern at IT Dose Infosystem Pvt. Ltd., where he gained experience in backend development practices using Spring Boot in a hospital software system.
+
+He is proficient in various programming languages and tools such as C, Java, HTML, CSS, DBMS, Spring Boot, Spring Security, MySQL, React, and Visual Studio Code IDE. Dipesh also has skills in Computer Science subjects like Object-Oriented Programming, Data Structures, DBMS, Software Engineering, Low-Level Design, and Computer Networks.
+
+Furthermore, Dipesh has held positions of responsibility as Co-Head of the Publicity Department in the Cultural Council at his university and has showcased key skills such as being accountable, enthusiastic, ambitious, committed, a fast learner, hardworking, influential, creative, and a mentor. He has achieved coding milestones by solving over 550 high-quality problems on platforms like LeetCode, CodeForces, CodeStudio, and CodeChef.
+INFO:root:Session ID: 1b5d6dba-9ee1-460c-aa7b-ccace17842b5, User Query: where he good at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 1b5d6dba-9ee1-460c-aa7b-ccace17842b5, AI Response: Based on the provided context, the individual seems to excel in coding and problem-solving, particularly in competitive programming. They have achieved high ratings on platforms like LeetCode and CodeForces, as well as global ranks in various contests. Additionally, they have experience in testing, query handling, and data retrieval. In academic projects, they have showcased proficiency in building responsive frontends, implementing CRUD operations, optimizing API payloads, integrating security measures, and utilizing cloud services like AWS for image storage. They have also developed a full-stack loan prediction system with a high accuracy rate.
+INFO:root:Session ID: c158a1a5-0acf-42c5-b58e-1e16087d6e72, User Query: where he good at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: c158a1a5-0acf-42c5-b58e-1e16087d6e72, AI Response: Dipesh Dhiman is skilled in competitive programming, as evidenced by solving over 550 high-quality problems on platforms like LeetCode, CodeForces, etc., using optimal approaches. He has achieved high ratings on platforms such as CodeForces and LeetCode, indicating his proficiency. Additionally, Dipesh has achieved impressive global ranks in coding contests on LeetCode and CodeForces, showcasing his competitive programming abilities.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 704f5257-f620-4d1c-809d-de60b49fcd26, User Query: where he good at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 704f5257-f620-4d1c-809d-de60b49fcd26, AI Response: He is proficient in several areas including competitive programming, problem-solving on platforms like LeetCode, CodeForces, and others. He has achieved high ratings on platforms like CodeForces and LeetCode. He is also skilled in web development, having created projects like TaskManager Pro and Portfolio Builder using technologies like React.js, Node.js, and MongoDB. He is familiar with languages like C/C++, Python, JavaScript, Java, and frameworks such as React and Express. Additionally, he has experience in using various tools and platforms for development, DevOps, and monitoring such as Git, AWS, Jenkins, and Prometheus.
+INFO:root:Session ID: 9d0275a0-8464-437f-a44b-546cc012108e, User Query: where he good at iit, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9d0275a0-8464-437f-a44b-546cc012108e, AI Response: At IIT Kharagpur, Dipesh was skilled in software development and project management. He developed projects like TaskManager Pro and Portfolio Builder, showcasing proficiency in technologies like React.js, Node.js, and MongoDB. He also demonstrated expertise in creating secure authentication systems, implementing backend services, and ensuring efficient task management. Dipesh's skills encompassed languages like C/C++, Python, JavaScript, Java, and Scala, along with frameworks like React, Express, Spring Boot, and ASP.NET. Additionally, he was proficient in various tools and platforms such as Git, Docker, AWS, MySQL, PostgreSQL, and MongoDB. His experience with DevOps and monitoring tools like Jenkins, Prometheus, Grafana, and ELK Stack further highlights his diverse skill set.
+INFO:root:Session ID: 47351613-d102-419d-b1b9-0ac95990062a, User Query: where rahul good at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 47351613-d102-419d-b1b9-0ac95990062a, AI Response: Rahul Kumar is skilled in various areas including software development using technologies like React.js, TailwindCSS, Node.js, Express, and MongoDB. He has experience in developing responsive web applications, implementing RESTful APIs, optimizing database queries, and deploying applications on cloud services like AWS. Additionally, Rahul has expertise in competitive programming and has excelled in solving high-quality problems on platforms like LeetCode, CodeForces, CodeStudio, CodeChef, and GeekForGeeks. He has achieved impressive ratings and global ranks in coding competitions, showcasing his proficiency in algorithms and data structures.
+INFO:root:Session ID: 47351613-d102-419d-b1b9-0ac95990062a, User Query: was he good candidate, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 47351613-d102-419d-b1b9-0ac95990062a, AI Response: Based on the information provided, Dipesh appears to be a strong candidate with a solid foundation in computer engineering, relevant skills in web development technologies, experience as a Backend Developer Intern, involvement in coding achievements, and leadership experience as Co-Head of Publicity Department. His academic performance, technical skills, work experience, and extracurricular activities indicate that he is a competent and well-rounded candidate.
+INFO:root:Session ID: 47351613-d102-419d-b1b9-0ac95990062a, User Query: was he good candidate, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 47351613-d102-419d-b1b9-0ac95990062a, AI Response: Based on the information provided, Dipesh Dhiman seems to be a strong candidate with a diverse skill set and experience in areas such as web development, software engineering, and leadership roles. His experience as a Backend Developer Intern and skills in technologies like Spring Boot, Java, React, MySQL, and Spring Security showcase his practical knowledge in the field. Additionally, his academic achievements and involvement in coding platforms demonstrate a commitment to learning and development. Overall, Dipesh appears to be a competent candidate for positions requiring a mix of technical skills, leadership qualities, and a strong work ethic.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, User Query: was dipesh good candidate, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, AI Response: Based on the provided information, Dipesh Dhiman seems to be a good candidate. He is located in Delhi, India, has an 8.0 CGPA, and can be contacted via phone at +91 9971605522 or email at dipeshdhiman_co22a4_06@dtu.ac.in. Additionally, he has a LinkedIn profile, which may provide additional insights into his skills and experience.
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, User Query: was he good at cp, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, AI Response: Yes, based on the context provided, the individual was skilled in Competitive Programming, being in the top 3.2% among over 107,000 users on a competitive programming platform.
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, User Query: was rahul good, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, AI Response: As an AI assistant, I do not have personal experiences or interactions with individuals. Therefore, I cannot provide an opinion on whether Rahul Kumar is good or not.
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, User Query: where rahul studied, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, AI Response: Rahul Kumar studied Computer Science and Engineering at the Indian Institute of Technology (IIT) Kharagpur, where he completed an Integrated Dual Degree program obtaining a BTech and MTech degrees.
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, User Query: where was he good at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 62a0b806-2c2e-4ee6-80ac-a8b6a53f6e76, AI Response: As an influential and creative mentor, he was good at providing guidance and support to others in their academic projects, helping them cultivate hardworking and innovative approaches to their work.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, User Query: whats dipesh good at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, AI Response: Based on the information provided, Dipesh Dhiman is pursuing a B.Tech in Computer Engineering at Delhi Technological University and has a CGPA of 8.0. Additionally, he scored 91.8% in Class XII and 92.0% in Class X. Therefore, Dipesh appears to be skilled in computer engineering and has a strong academic background indicating proficiency in academics.
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, User Query: should he be selected for sde roles and why, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, AI Response: Given the context of being a Backend Developer Intern, this candidate could be a strong candidate for Software Developer Engineer (SDE) roles. Having experience as a Backend Developer Intern indicates that the candidate has practical experience working on backend development tasks and projects. This experience can provide foundational knowledge and skills relevant to SDE roles, as backend development typically involves working with databases, server-side programming, and integrating systems. Additionally, familiarity with database management systems (DBMS) can also be beneficial for SDE roles, as understanding how data is stored, manipulated, and retrieved is important for designing scalable and efficient software solutions. Overall, the combination of hands-on backend development experience and knowledge of DBMS gained as a Backend Developer Intern could make this candidate well-suited for SDE roles in the software engineering field.
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, User Query: is he goood for cp, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, AI Response: Yes, based on the context provided, it seems like he is good for Competitive Programming (CP). Being in the top 3.2% among over 107,000 users on a Competitive Programming sheet indicates that he has strong problem-solving skills, dedication, and knowledge in this field. Additionally, descriptors like "hardworking," "influential," "creative," and "mentor" further suggest that he possesses the traits and experience that could contribute to success in Competitive Programming.
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, User Query: is he goood for cp, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, AI Response: Based on the skills and qualities described, this individual seems well-suited for a career in a competitive field like computer programming. Their combination of being hardworking, ambitious, enthusiastic, and committed makes them an ideal candidate for a challenging role that requires accountability and dedication. Additionally, their strong work ethic and ability to quickly learn new concepts are valuable assets in the fast-paced environment of computer programming.
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, User Query: is he goood for cp, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, AI Response: Based on the information provided, the individual has a background in Computer Science subjects such as Object-Oriented Programming, Data Structures, and Computer Networks. While the specific experience in competitive programming (CP) is not mentioned, the knowledge and skills acquired in these subjects can be beneficial for CP. However, it would be helpful to know more about the individual's specific coding skills, problem-solving abilities, and interest in competitive programming to determine if they would excel in CP.
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, User Query: is he goood for backend, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e33273a0-5f1e-4e15-8f8c-e3aa3fe38aca, AI Response: Based on the context provided, the Backend Developer Intern has observed and learned backend development practices using Spring Boot in a hospital software. It indicates that the intern is gaining experience with backend technologies and frameworks like Spring Boot. This experience suggests that the intern is being exposed to relevant tools and practices in backend development, which could be beneficial for their growth as a backend developer.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7cbf1b45-b26c-47d1-b856-9156d1f60e48, User Query: tell me about candidate, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7cbf1b45-b26c-47d1-b856-9156d1f60e48, AI Response: The candidate appears to be a hardworking and influential individual with a creative mindset. They have experience in Java, HTML, CSS, DBMS, and operating systems. Furthermore, their knowledge spans various computer science subjects such as Object-Oriented Programming, Data Structures, DBMS, Software Engineering, Low-Level Design, and Computer Networks. Additionally, they have held positions of responsibility, such as being the Co-Head of the Publicity Department in the Cultural Council. Overall, this candidate seems to have a strong technical background coupled with leadership experience.
+INFO:root:Session ID: 9aed6062-59e7-4236-b6cf-511b157254b4, User Query: tell me basic info about him, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9aed6062-59e7-4236-b6cf-511b157254b4, AI Response: Dipesh Dhiman is a Computer Engineering student at Delhi Technological University with an 8.0 CGPA. He completed his Class XII education at SCSD Sarvodaya Vidyalaya, New Delhi, achieving 91.8%, and his Class X education at Citizen Model School, with 92.0%. Dipesh is described as hardworking, influential, creative, and a mentor.
+INFO:root:Session ID: 9f3ee3cc-129a-4ce6-a5c2-561f0c7a91bc, User Query: hello, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9f3ee3cc-129a-4ce6-a5c2-561f0c7a91bc, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 2c9d78ef-c2e4-4bf6-a2d6-404a29a3c161, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2c9d78ef-c2e4-4bf6-a2d6-404a29a3c161, AI Response: Dipesh Dhiman is a student currently pursuing a B.Tech in Computer Engineering at Delhi Technological University in New Delhi, India. He achieved an 8.0 CGPA in his education there. Prior to this, he completed his Class XII from SCSD Sarvodaya Vidyalaya in New Delhi with a score of 91.8%, and his Class X from Citizen Model School with a score of 92.0%. Dipesh can be reached at +91 9971605522 or dipeshdhiman_co22a4_06@dtu.ac.in. He also has a LinkedIn profile.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 32f05d93-cb9e-4755-bc9c-01e1c35eb663, User Query: tell me about rakesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 32f05d93-cb9e-4755-bc9c-01e1c35eb663, AI Response: I'm sorry, but the information provided does not include any details about Rakesh. If you have any specific questions or need assistance with anything else, feel free to ask!
+INFO:root:Session ID: 7d829e39-e12a-4eb3-8eb7-3ed3619502ff, User Query: hello chat, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7d829e39-e12a-4eb3-8eb7-3ed3619502ff, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 0ed6e1f5-4f13-4560-a780-83d651029903, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0ed6e1f5-4f13-4560-a780-83d651029903, AI Response: Dipesh Dhiman is a student based in Delhi, India. He is currently pursuing a B.Tech degree in Computer Engineering at Delhi Technological University and has maintained an 8.0 CGPA. In his Class XII board exams (AISSCE/CBSE), he achieved a percentage of 91.8% from SCSD Sarvodaya Vidyalaya, New Delhi. In his Class X board exams (AISCE/CBSE), he secured 92.0% from Citizen Model School. Dipesh can be contacted at +91 9971605522 or dipeshdhiman_co22a4_06@dtu.ac.in. He also has a LinkedIn profile.
+INFO:root:Session ID: 67ceb7a0-3fb2-4243-9881-08bb8194bfab, User Query: hey, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 67ceb7a0-3fb2-4243-9881-08bb8194bfab, AI Response: Hello! How can I help you today?
+INFO:root:Session ID: 4c3a6ddc-4cd5-4124-beb7-a638b5dc7357, User Query: hello, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 4c3a6ddc-4cd5-4124-beb7-a638b5dc7357, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 4427a894-602c-408b-a75f-03800a532173, User Query: hello chat, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 4427a894-602c-408b-a75f-03800a532173, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: ac3d4ab6-588d-4782-89b2-870f7d81e503, User Query: tell me about dipesh, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ac3d4ab6-588d-4782-89b2-870f7d81e503, AI Response: Dipesh Dhiman is a B.Tech student specializing in Computer Engineering at Delhi Technological University (DTU), where he is expected to graduate in 2026. He has achieved a CGPA of 8.0 in his studies. Before his current education, he completed his Class XII at SCSD Sarvodaya Vidyalaya with a score of 91.8% and his Class X at Citizen Model School with a score of 92.0%. Dipesh is based in Delhi, India, and can be contacted via phone or email, and he has a LinkedIn profile. 
+INFO:root:Session ID: 9bddadae-303e-4867-b277-1e8224eb39b4, User Query: is he good at cp, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9bddadae-303e-4867-b277-1e8224eb39b4, AI Response: Yes, based on the context provided, he is very good at competitive programming (CP). He ranks in the top 3.2% among over 107,000 users on the TLE CP-31 Competitive Programming Sheet and has solved over 550 high-quality problems on various platforms. His ratings on CodeForces and LeetCode also indicate a strong proficiency in CP. Additionally, achieving a global rank of 1,022 in a LeetCode contest highlights his competitive skills. Overall, he demonstrates a solid understanding and capability in competitive programming.
+INFO:root:Session ID: 9a4b940d-0b4a-4564-9fb6-286c275d095e, User Query: tell about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9a4b940d-0b4a-4564-9fb6-286c275d095e, AI Response: Dipesh Dhiman is a student pursuing B.Tech in Computer Engineering at Delhi Technological University in New Delhi. He is a high-achieving individual with an 8.0 CGPA in his academic achievements. He has completed Class XII with a score of 91.8% and Class X with a score of 92.0%.
+
+Dipesh has shown leadership skills by co-leading a team of 30 members in planning and executing publicity strategies for various cultural events. He successfully managed the promotion of Engifest (Cultural Fest) by increasing attendance up to 1.75 lac and participation through effective marketing campaigns.
+
+His key skills include being accountable, enthusiastic, ambitious, committed, a fast learner, hardworking, influential, creative, and a mentor.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 8d75b565-65ae-4774-ad68-ed38ebf523e6, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 8d75b565-65ae-4774-ad68-ed38ebf523e6, AI Response: Dipesh Dhiman is a student currently pursuing a B.Tech in Computer Engineering at Delhi Technological University in New Delhi. He completed his Class XII from SCSD Sarvodaya Vidyalaya in New Delhi with a score of 91.8% and his Class X from Citizen Model School in New Delhi with a score of 92.0%. Dipesh can be reached at +91 9971605522 or via email at dipeshdhiman_co22a4_06@dtu.ac.in.
+INFO:root:Session ID: c0a224cd-4cfe-4b2c-be68-1129251e478a, User Query: what do you know about sachin, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: c0a224cd-4cfe-4b2c-be68-1129251e478a, AI Response: I'm sorry, can you provide more context or details about "Sachin" so that I can better assist you with your query?
+INFO:root:Session ID: 2035a237-4854-409e-8ab5-41b03d45bfbe, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2035a237-4854-409e-8ab5-41b03d45bfbe, AI Response: I'm sorry, but without more specific context, I am unable to provide information about Dipesh. If you could provide more details or a specific question, I'd be happy to help you learn more.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 78d294e2-e20a-4d2b-aedd-ba0d9e79c217, User Query: tell me about dipesh in depth, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 78d294e2-e20a-4d2b-aedd-ba0d9e79c217, AI Response: Dipesh Dhiman is a student based in Delhi, India. He is currently pursuing a B.Tech in Computer Engineering from Delhi Technological University, expected to graduate in 2026 with an 8.0 CGPA. In his Class XII AISSCE/CBSE exams at SCSD Sarvodaya Vidyalaya, New Delhi, he achieved an impressive score of 91.8%. In his Class X AISCE/CBSE exams at Citizen Model School, New Delhi, he scored 92.0%.
+
+For further information or a more detailed analysis, is there anything specific you would like to know about Dipesh?
+INFO:root:Session ID: 3247e692-1a2c-4517-a8ea-051b7d8127ab, User Query: tell me about dipesh in depth, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 3247e692-1a2c-4517-a8ea-051b7d8127ab, AI Response: Dipesh Dhiman is a student currently pursuing a B.Tech in Computer Engineering at Delhi Technological University, achieving an impressive 8.0 CGPA. He completed his Class XII from SCSD Sarvodaya Vidyalaya, New Delhi, with a score of 91.8% and his Class X from Citizen Model School, New Delhi, with a score of 92.0%.
+
+Dipesh also has practical experience as a Backend Developer Intern at IT Dose Infosystem Pvt. Ltd. During this internship, he observed and learned backend development practices using Spring Boot in a hospital software system.
+
+If you need more specific information or details about Dipesh, please let me know.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 50faf0cb-ba5f-48e4-98d8-61201a24e3a3, User Query: was he good at iit, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 50faf0cb-ba5f-48e4-98d8-61201a24e3a3, AI Response: Based on the provided information, the individual studying at IIT Kharagpur has a high academic standing with a Grade Point Average (GPA) of 9.2 out of 10. Additionally, their experience as a Backend Developer Intern demonstrates practical learning in backend development practices using Spring Boot in a hospital software system. This suggests that he was performing well academically and gaining valuable hands-on experience during his time at IIT Kharagpur.
+INFO:root:Session ID: a92289b5-f4aa-4f3f-91b1-d902ca34f642, User Query: what was his name, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: a92289b5-f4aa-4f3f-91b1-d902ca34f642, AI Response: The name of the person mentioned in the context is Dipesh Dhiman.
+INFO:root:Session ID: e6c5b73c-58bd-421c-9c1a-7975301afb48, User Query: tell me about rahul, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: e6c5b73c-58bd-421c-9c1a-7975301afb48, AI Response: Rahul Kumar is a Full Stack Developer with an Integrated Dual Degree (BTech/MTech) in Computer Science and Engineering from IIT Kharagpur. He can be contacted via email at rahulkumar2207@gmail.com or by phone at +91 8117244114. Rahul is based in India and has expertise in various aspects of software development.
+INFO:root:Session ID: 7d15dc28-aaa5-4e31-9081-b008b4aa7ad3, User Query: what are his skills, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7d15dc28-aaa5-4e31-9081-b008b4aa7ad3, AI Response: His technical skills include proficiency in C++ and Python programming languages, as well as experience with Spring Boot, Spring Security, MySQL, React, FastAPI, AWS, RAG, and LangChain in web frameworks and tools. He also has knowledge in Java, HTML, CSS, DBMS, and Operating Systems. In addition, he has expertise in problem-solving through data structures and algorithms and competitive programming. He is familiar with various computer science subjects such as Object-Oriented Programming, Data Structures, DBMS, Software Engineering, Low-Level Design, and Computer Networks.
+INFO:root:Session ID: 6db3853b-6fd3-4436-8354-99a9870f9b30, User Query: who was in iit, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 6db3853b-6fd3-4436-8354-99a9870f9b30, AI Response: In the provided context, Rahul Kumar was in IIT Kharagpur, pursuing an Integrated Dual Degree (BTech/MTech) program.
+INFO:root:Session ID: 199443cc-f3ae-4712-9b7c-e918baf03811, User Query: where was dipesh at, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 199443cc-f3ae-4712-9b7c-e918baf03811, AI Response: Dipesh Dhiman is currently located in Delhi, India.
+INFO:root:Session ID: 9dd5bfef-2320-4ac3-8a32-ca6128fbc100, User Query: where did he graduated from, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9dd5bfef-2320-4ac3-8a32-ca6128fbc100, AI Response: He graduated with a B.Tech (Bachelor of Technology) degree in Computer Engineering from Delhi Technological University.
+INFO:root:Session ID: 8d3c0259-50ce-48ac-aec7-98e3678e75d9, User Query: what about rahul, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 8d3c0259-50ce-48ac-aec7-98e3678e75d9, AI Response: Rahul Kumar is a Full Stack Developer with an Integrated Dual Degree (BTech/MTech) in Computer Science and Engineering from IIT Kharagpur. You can contact him at rahulkumar2207@gmail.com or on +91 8117244114. He is based in India.
+INFO:root:Session ID: 255f226a-66af-4987-b7fc-99239b89aaf9, User Query: hye gpt, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 255f226a-66af-4987-b7fc-99239b89aaf9, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 0c88b842-dc0b-47c9-acaa-9a733fb1d248, User Query: hye, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0c88b842-dc0b-47c9-acaa-9a733fb1d248, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 618d29f7-4003-4819-ba43-343aa3f487d5, User Query: hey, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 618d29f7-4003-4819-ba43-343aa3f487d5, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: a06c016a-8992-4d53-8575-94c1b9fa2092, User Query: tell me who is better dipesh or rahul, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: a06c016a-8992-4d53-8575-94c1b9fa2092, AI Response: Determining who is "better" between Dipesh Dhiman and Rahul Kumar depends on the context. 
+
+- Dipesh is currently pursuing a B.Tech in Computer Engineering at Delhi Technological University and has achieved an 8.0 CGPA, along with strong academic performance in his previous classes.
+  
+- Rahul has a more advanced academic background, enrolled in an Integrated Dual Degree (BTech/MTech) in Computer Science and Engineering at IIT Kharagpur and works as a Full Stack Developer.
+
+If you are looking for academic credentials and experience in the tech industry, Rahul may have an edge due to his MTech program and professional experience. However, if the context is about potential or recent academic performance, Dipesh could also be considered strong. 
+
+Ultimately, "better" will depend on the specific criteria you are using to evaluate them, such as academic performance, experience, skills, or projects.
+INFO:root:Session ID: 062ae2c5-57ad-4911-a8a1-472969725f7e, User Query: who is better dipesh or rahul, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 062ae2c5-57ad-4911-a8a1-472969725f7e, AI Response: As an AI assistant, I cannot provide subjective opinions or make value judgments on individuals based on limited information. Both Dipesh and Rahul have impressive educational backgrounds with their respective achievements. Dipesh is pursuing B.Tech in Computer Engineering from Delhi Technological University with a CGPA of 8.0, while Rahul is an Integrated Dual Degree (BTech/MTech) student in CSE at IIT Kharagpur and a Full Stack Developer. The comparison between the two individuals would depend on the specific criteria or context you are considering, such as academic achievements, work experience, or expertise in a particular field.
+INFO:root:Session ID: 0a445acf-8f55-4604-b24e-1993c6476204, User Query: for sde roles, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0a445acf-8f55-4604-b24e-1993c6476204, AI Response: For software development engineer (SDE) roles, your experience with backend development using Spring Boot in a hospital software system could be valuable. Your proficiency in programming languages such as C++ and Python, as well as your familiarity with web frameworks and tools like React and AWS, will also be assets in pursuing SDE positions. Additionally, your problem-solving skills in data structures and algorithms, along with your experience with integrating AWS S3 for image storage, can further strengthen your candidacy for SDE roles. Consider highlighting these technical skills and experiences in your application materials and interviews when applying for SDE positions. 
+INFO:root:Session ID: f1187c5f-3c5e-4adb-8384-b6b13fa85487, User Query: so dipesh or rahul, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: f1187c5f-3c5e-4adb-8384-b6b13fa85487, AI Response: Based on the provided information, Dipesh is a Computer Engineering student at Delhi Technological University, whereas Rahul is a Full Stack Developer with an integrated dual degree in Computer Science and Engineering from IIT Kharagpur. Dipesh's academic background includes his B.Tech in Computer Engineering from DTU, while Rahul has not mentioned his educational details but has mentioned work experience. So, if you are looking for a student, you may consider Dipesh, and if you are interested in a professional, you may consider Rahul.
+INFO:root:Session ID: 86deca66-2576-4c91-8731-82ade25b4269, User Query: hye, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 86deca66-2576-4c91-8731-82ade25b4269, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 8a7f967b-dd9b-40be-9bd5-1a977c32eb78, User Query: how good is dipesh on scale from 0-10, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 8a7f967b-dd9b-40be-9bd5-1a977c32eb78, AI Response: Based on the provided information, Dipesh appears to be a diligent and skilled individual with a strong educational background in Computer Engineering. He has achieved an 8.0 CGPA in his B.Tech program and scored 91.8% in Class XII and 92.0% in Class X. Additionally, Dipesh gained practical experience as a Backend Developer Intern, where he worked on backend development practices using Spring Boot. Considering this information, Dipesh would likely be rated 9 out of 10 based on his academic performance, internship experience, and developed skills in backend development practices.
+INFO:root:Session ID: 7f4a53db-d007-4f42-8107-44d598a40ab0, User Query: what would you rate him, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7f4a53db-d007-4f42-8107-44d598a40ab0, AI Response: Based on the information provided, I would rate the individual quite highly in terms of their coding achievements. They have a strong track record of solving high-quality problems on various platforms like LeetCode, CodeForces, and others. Additionally, achieving global rank 1,022 in a LeetCode biweekly contest is quite impressive. Overall, I would rate this individual as highly skilled in coding and problem-solving.
+INFO:root:Session ID: 2286a247-e3be-4bd9-8629-d130d853a343, User Query: what would you rate him out of 0-10, Model: gpt-4o-mini
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2286a247-e3be-4bd9-8629-d130d853a343, AI Response: Based on the provided academic performance, Dipesh Dhiman has a strong academic record with an 8.0 CGPA in his B.Tech program and high percentages in his Class XII (91.8%) and Class X (92.0%). While I cannot assign a precise numerical rating without specific criteria for evaluation, if we consider these achievements and the context of academic performance generally, he could be rated around 8-9 out of 10, reflecting his solid performance. However, the final rating would depend on additional criteria such as extracurricular activities, projects, and personal qualities.
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A6930>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A6630>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.4s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A6600>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A79B0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A7BF0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 1.4s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A7BC0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000018055214080>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DB3CB60>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 2.3s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A6D20>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A7C20>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A7740>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+ERROR:backoff:Giving up send_request(...) after 4 tries (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806D9A42C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DB3EDB0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFFA7B0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.3s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFF8830>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFFA690>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFF82C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.8s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DB3EE70>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFF8230>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFFA3C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 3.8s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DB3ED50>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFF9040>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFFA6C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+ERROR:backoff:Giving up send_request(...) after 4 tries (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001806DFF9E50>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+INFO:root:Session ID: b3d0ca04-635e-4f04-be9f-e1842b77d28a, User Query: where dipesh good at?, Model: gpt-3.5-turbo
+INFO:openai._base_client:Retrying request to /embeddings in 0.465104 seconds
+INFO:openai._base_client:Retrying request to /embeddings in 0.882058 seconds
+ERROR:root:Error during RAG chain invocation
+Traceback (most recent call last):
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_transports\default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_sync\connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_sync\connection.py", line 101, in handle_request
+    raise exc
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_sync\connection.py", line 78, in handle_request
+    stream = self._connect(request)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_sync\connection.py", line 124, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_backends\sync.py", line 207, in connect_tcp
+    with map_exceptions(exc_map):
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\openai\_base_client.py", line 972, in request
+    response = self._client.send(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_transports\default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "C:\Python312\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ConnectError: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Rag Chatbot\rag-fastapi-project\main.py", line 44, in chat
+    result = rag_chain.invoke({
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 5431, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 3045, in invoke
+    input_ = context.run(step.invoke, input_, config, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\passthrough.py", line 511, in invoke
+    return self._call_with_config(self._invoke, input, config, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 1940, in _call_with_config
+    context.run(
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\config.py", line 428, in call_func_with_variable_args
+    return func(input, **kwargs)  # type: ignore[call-arg]
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\passthrough.py", line 497, in _invoke
+    **self.mapper.invoke(
+      ^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 3774, in invoke
+    output = {key: future.result() for key, future in zip(steps, futures)}
+                   ^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 3758, in _invoke_step
+    return context.run(
+           ^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 5431, in invoke
+    return self.bound.invoke(
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\branch.py", line 235, in invoke
+    output = runnable.invoke(
+             ^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\runnables\base.py", line 3047, in invoke
+    input_ = context.run(step.invoke, input_, config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\retrievers.py", line 259, in invoke
+    result = self._get_relevant_documents(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 1079, in _get_relevant_documents
+    docs = self.vectorstore.similarity_search(query, **_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 603, in similarity_search
+    docs_and_scores = self.similarity_search_with_score(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 700, in similarity_search_with_score
+    query_embedding = self._embedding_function.embed_query(query)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_openai\embeddings\base.py", line 638, in embed_query
+    return self.embed_documents([text], **kwargs)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_openai\embeddings\base.py", line 590, in embed_documents
+    return self._get_len_safe_embeddings(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\langchain_openai\embeddings\base.py", line 478, in _get_len_safe_embeddings
+    response = self.client.create(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\openai\resources\embeddings.py", line 129, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\openai\_base_client.py", line 1249, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Rag Chatbot\rag-fastapi-project\venv\Lib\site-packages\openai\_base_client.py", line 1004, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+INFO:openai._base_client:Retrying request to /embeddings in 0.432646 seconds
+INFO:openai._base_client:Retrying request to /embeddings in 0.841039 seconds
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E83EFA70>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B12DE0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.7s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B12F90>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8CA40>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8CB00>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.5s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8CCB0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8C440>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8D040>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 1.5s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8D310>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8D7C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8C5F0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+ERROR:backoff:Giving up send_request(...) after 4 tries (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000267E8B8D250>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FB932C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FB934A0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 1.0s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FB93650>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC10230>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC10320>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 0.4s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC104D0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC108C0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC10980>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+INFO:backoff:Backing off send_request(...) for 2.6s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC10B30>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+WARNING:urllib3.connectionpool:Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC10BF0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+WARNING:urllib3.connectionpool:Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC10C20>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+ERROR:backoff:Giving up send_request(...) after 4 tries (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001EB0FC11160>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: a385ccd4-b03d-4c38-af49-7fda864f504d, User Query: hey, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: a385ccd4-b03d-4c38-af49-7fda864f504d, AI Response: Hello! How can I assist you today?
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0f8b4d9c-0dfc-499d-8144-d72396d1c379, User Query: hey, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 0f8b4d9c-0dfc-499d-8144-d72396d1c379, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: 5bd0d68c-9e6a-4c9c-9a95-b9876afb508f, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 5bd0d68c-9e6a-4c9c-9a95-b9876afb508f, AI Response: Dipesh Dhiman is a student based in Delhi, India. He is pursuing a B.Tech in Computer Engineering at Delhi Technological University, with a current CGPA of 8.0. In his previous academic achievements, he scored 91.8% in the AISSCE/CBSE Class XII exam from SCSD Sarvodaya Vidyalaya and 92.0% in the AISCE/CBSE Class X exam from Citizen Model School. Dipesh can be reached at +91 9971605522 or via email at dipeshdhiman_co22a4_06@dtu.ac.in.
+INFO:root:Session ID: cdd45e46-8a02-4d64-b1c4-c7f2c573d356, User Query: tell me about harsh bawana, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: cdd45e46-8a02-4d64-b1c4-c7f2c573d356, AI Response: I'm sorry, but based on the provided context, there is no information available about a person named Harsh Bawana. If you can provide more details or context, I would be happy to help you further.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9d12c9e8-10c5-49f2-b4ac-d92223ada9d4, User Query: tell me his cp stats, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 9d12c9e8-10c5-49f2-b4ac-d92223ada9d4, AI Response: Here are Dipesh Dhiman's competitive programming statistics based on the provided information:
+
+1. Achieved Global rank 1,022 in LeetCode Biweekly Contest 154.
+2. Achieved Global rank 2,474 in CodeForces round 1013 (Div 3).
+3. Top 3.2% among 107k+ users on TLE CP\u201131 Competitive Programming Sheet.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: eba5cb46-e48c-46a1-8070-f6e74e4c744e, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: eba5cb46-e48c-46a1-8070-f6e74e4c744e, AI Response: Dipesh Dhiman is a student based in Delhi, India. He is currently pursuing a B.Tech in Computer Engineering at Delhi Technological University, where he has achieved an 8.0 CGPA. In his Class XII exams (AISSCE/CBSE), he scored 91.8% from SCSD Sarvodaya Vidyalaya, New Delhi. In his Class X exams (AISCE/CBSE), he scored 92.0% from Citizen Model School, New Delhi. Dipesh can be contacted at +91 9971605522 or dipeshdhiman_co22a4_06@dtu.ac.in.
+INFO:root:Session ID: a9119041-e5e1-4268-aeb9-1e49ee33bcad, User Query: tell me about tanuj, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: a9119041-e5e1-4268-aeb9-1e49ee33bcad, AI Response: I'm sorry, but based on the information provided, there is no mention of anyone named "Tanuj." If you can provide more context or specific details, I'd be happy to help you further.
+INFO:root:Session ID: 12efdaa7-e05a-40d1-b9c6-74df59472222, User Query: tell me about him, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 12efdaa7-e05a-40d1-b9c6-74df59472222, AI Response: Dipesh Dhiman is a student currently pursuing a B.Tech in Computer Engineering at Delhi Technological University in New Delhi. He completed his Class XII from SCSD Sarvodaya Vidyalaya with a score of 91.8% and his Class X from Citizen Model School with a score of 92.0%. Dipesh can be contacted at +91 9971605522 or via email at dipeshdhiman_co22a4_06@dtu.ac.in. He also has a LinkedIn profile.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: ad457f6e-9121-4a4d-a399-bebe5c0f0099, User Query: hey, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ad457f6e-9121-4a4d-a399-bebe5c0f0099, AI Response: Hello! How can I assist you today?
+INFO:root:Session ID: a2b31cd9-b94f-4cd4-a4db-81075a408777, User Query: tell me about dipesh dhiman result, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: a2b31cd9-b94f-4cd4-a4db-81075a408777, AI Response: I apologize, but without specific information about Dipesh Dhiman and which result you are referring to, I am unable to provide details. Can you please provide more context or clarify your question so I can better assist you?
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: cf161dd2-e30d-41ca-ae92-2715f4088059, User Query: what sem result is this, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: cf161dd2-e30d-41ca-ae92-2715f4088059, AI Response: This is the semester result of the students for their academic session. The results show the grades obtained by the students in different subjects or courses they have taken during the semester.
+INFO:root:Session ID: 1c21eef4-df8e-4444-8bf6-3e2ff377a394, User Query: tell me 2k22/co/170 result, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 1c21eef4-df8e-4444-8bf6-3e2ff377a394, AI Response: I'm sorry, but based on the provided context, there is no information available for the roll number 2K22/CO/170.
+INFO:root:Session ID: 11c89394-19db-4034-acff-5881c2545b7e, User Query: dipesh dhiman?, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 11c89394-19db-4034-acff-5881c2545b7e, AI Response: I'm sorry, but there is no information provided about Dipesh Dhiman in the context you have given. If you need assistance with anything else or have more context to share, feel free to ask!
+INFO:root:Session ID: 8b4f13a0-1038-4efb-bdf7-014d0e6f8209, User Query: tell me someones resukt, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 8b4f13a0-1038-4efb-bdf7-014d0e6f8209, AI Response: Sure, here is the result of student number 214: 
+
+Student ID: 2K22/CO/298  
+Name: NAMAN ROHITAS  
+Grades: A+ A O A+ O  
+CGPA: 9.16  
+Total Credits: 19
+INFO:root:Session ID: 1f0a45bf-0541-40ec-ae4c-a16c461bf4a5, User Query: what about dipesh dhiman, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 1f0a45bf-0541-40ec-ae4c-a16c461bf4a5, AI Response: I'm sorry, but the information provided does not include any details about Dipesh Dhiman. It seems that there is no record of Dipesh Dhiman in the context provided. If you have any other questions or need assistance with something else, please feel free to ask.
+INFO:root:Session ID: c6f39baa-828f-494d-b81c-ff9cb5567751, User Query: 2k22/co, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: c6f39baa-828f-494d-b81c-ff9cb5567751, AI Response: 2K22/CO refers to the code assigned to a particular batch, possibly associated with a course or program. In the given context, it seems to be related to the batch or class of students who have taken various courses such as Compiler Design, Artificial Intelligence, Computer Networks, Pattern Recognition, Money, Banking and Finance, Mathematical Economics, and Fundamentals of Management.
+INFO:root:Session ID: ce5866a9-0d3f-41e0-b1ad-b163057eb64e, User Query: 2k22/co/170, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: ce5866a9-0d3f-41e0-b1ad-b163057eb64e, AI Response: I'm sorry, but there is no information provided for the student with the roll number 2K22/CO/170 in the provided context. If you need information about a specific student, please provide the relevant details.
+INFO:root:Session ID: 885c7505-2017-4105-9035-c5b2e5dc7110, User Query: dipesh dhiman, 2k22/co/170, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 885c7505-2017-4105-9035-c5b2e5dc7110, AI Response: I'm sorry, but based on the given context, there is no information available for Dipesh Dhiman with the roll number 2K22/CO/170.
+INFO:root:Session ID: d729b1c7-e028-4994-9363-2feb5b4204d9, User Query: naman arora, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: d729b1c7-e028-4994-9363-2feb5b4204d9, AI Response: I'm sorry, but there is no information provided about "Naman Arora" in the given context. If you need assistance with something else, please feel free to ask!
+INFO:root:Session ID: 39b3fd80-47a5-4700-8b69-71c6625ae929, User Query: ayush, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 39b3fd80-47a5-4700-8b69-71c6625ae929, AI Response: Ayush Anand scored B, A, A+, B, B+ with a CGPA of 7.21. Ayush Chaudhary scored A, A, A, B, A with a CGPA of 7.58. Ayush Raghuvanshi scored A, A+, A+, A, A+ with a CGPA of 8.58. Ayush Kaim scored B, A, A, C, B with a CGPA of 6.63.
+INFO:root:Session ID: b281c261-77fa-4647-a795-9a0988664cb2, User Query: jatin, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: b281c261-77fa-4647-a795-9a0988664cb2, AI Response: It seems like you mentioned "jatin" in your input. How can I assist you with information about Jatin or do you have any specific question in mind related to the given context?
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7ec103b4-77e9-4c8a-8dc1-6d7baf3dec6f, User Query: tell me about dipesh, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 7ec103b4-77e9-4c8a-8dc1-6d7baf3dec6f, AI Response: Dipesh Dhiman is based in Delhi, India. His contact information includes his phone number +91 9971605522 and email address dipeshdhiman3@gmail.com. Additionally, he can be found on LinkedIn. If you need further information or specific details about Dipesh, feel free to ask.
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2b445e15-5c86-429f-bf06-8af21fff3868, User Query: tell me about 2k22/co/225, Model: gpt-3.5-turbo
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: 2b445e15-5c86-429f-bf06-8af21fff3868, AI Response: I'm sorry, but based on the provided context, there is no information available regarding 2k22/co/225.
